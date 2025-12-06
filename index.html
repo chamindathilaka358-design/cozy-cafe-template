@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cozy Corner Cafe - Coffee, Pastries, and Good Vibes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for a cafe aesthetic */
+        .hero-bg {
+            /* FIXED: Using simplified local image for Hero Background */
+            background-image: url('interior.jpg'); 
+            background-size: cover;
+            background-position: center;
+        }
+        /* Custom color palette for warmth */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'coffee-dark': '#4F3323',
+                        'coffee-light': '#D4C4B1',
+                        'cream': '#FFFDF9',
+                        'accent': '#A75F29',
+                    }
+                }
+            }
+        }
+        /* --- Animation Styles --- */
+        /* Smooth transition for hover effects */
+        .animated-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        /* Hover effect: lift and slight scale */
+        .animated-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* stronger shadow */
+        }
+    </style>
+</head>
+<body class="bg-cream font-sans">
+
+    <div class="bg-coffee-dark text-cream text-center text-sm py-2">
+        ✨ **SPECIAL OFFER:** Get 10% off your first online order this week! Use code **COZY10** at checkout.
+    </div>
+
+    <header class="bg-coffee-dark text-cream sticky top-0 z-10 shadow-lg">
+        <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+            <h1 class="text-2xl font-bold tracking-widest">COZY CORNER</h1>
+            
+            <div class="flex items-center space-x-6">
+                <nav class="hidden md:flex space-x-4">
+                    <a href="#about" class="hover:text-accent transition duration-300">Our Story</a>
+                    <a href="#menu" class="hover:text-accent transition duration-300">Menu</a>
+                    <a href="#testimonials" class="hover:text-accent transition duration-300">Reviews</a>
+                    <a href="#location" class="hover:text-accent transition duration-300">Location</a>
+                </nav>
+                
+               <a href="https://wa.me/9477028747?text=Hello%2C%20I%20would%20like%20to%20place%20an%20order%20now." target="_blank" class="bg-accent text-cream font-bold py-2 px-4 rounded-full shadow-md hover:bg-opacity-90 transition duration-300 whitespace-nowrap">
+    ⭐ Order Online
+</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-bg h-[60vh] md:h-[80vh] flex items-center justify-center text-center">
+        <div class="bg-black bg-opacity-40 p-8 rounded-lg max-w-2xl mx-4">
+            <h2 class="text-5xl md:text-7xl font-extrabold text-cream mb-4 tracking-tighter">
+                Welcome to The Cozy Corner Cafe
+            </h2>
+            <p class="text-xl text-coffee-light mb-8">
+                Your daily dose of comfort, freshly brewed and baked just for you.
+            </p>
+            <a href="#menu" class="bg-accent text-cream font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-opacity-90 transition duration-300">
+                Explore Our Menu
+            </a>
+        </div>
+    </section>
+
+<section id="about" class="py-16 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            
+            <div class="overflow-hidden rounded-xl shadow-2xl">
+                <img src="owner.jpg" 
+                     alt="Photo of the cafe owner smiling" 
+                     class="w-full h-96 object-cover"> 
+            </div>
+
+            <div>
+                <h2 class="text-4xl font-bold text-coffee-dark mb-6">Our Story: A Passion for People and Coffee</h2>
+                
+                <p class="text-lg text-gray-700 mb-4">
+                    The Cozy Corner Cafe was founded in **2025** by **Amara J.** with a simple dream: to create a warm, inviting space where great coffee and community meet. We believe every cup tells a story, which is why we meticulously source **single-origin, sustainable beans** from small farms around the world.
+                </p>
+                
+                <p class="text-lg text-gray-700 mb-6">
+                    More than just a café, we are your neighborhood living room. Our pastries are baked **fresh daily** using local ingredients, and our team is committed to making your day a little bit brighter, one latte at a time. Come settle in!
+                </p>
+                </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-16 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-coffee-dark mb-12">Featured Delights</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="animated-card text-center p-6 bg-cream shadow-xl rounded-lg border-t-4 border-accent cursor-pointer">
+                    <div class="text-5xl mb-4">☕</div>
+                    <h3 class="text-2xl font-semibold text-coffee-dark mb-2">Artisan Coffee</h3>
+                    <p class="text-gray-600 mb-4">Single-origin beans, hand-poured perfection. Try our signature Lavender Latte.</p>
+                    <span class="text-xl font-bold text-accent">$3.50 - $5.50</span>
+                </div>
+
+                <div class="animated-card text-center p-6 bg-cream shadow-xl rounded-lg border-t-4 border-accent cursor-pointer">
+                    <div class="text-5xl mb-4">🥐</div>
+                    <h3 class="text-2xl font-semibold text-coffee-dark mb-2">Fresh Pastries</h3>
+                    <p class="text-gray-600 mb-4">Baked in-house every morning. Our flaky Croissants are a must-try!</p>
+                    <span class="text-xl font-bold text-accent">$2.75 - $4.00</span>
+                </div>
+
+                <div class="animated-card text-center p-6 bg-cream shadow-xl rounded-lg border-t-4 border-accent cursor-pointer">
+                    <div class="text-5xl mb-4">🥪</div>
+                    <h3 class="text-2xl font-semibold text-coffee-dark mb-2">Light Bites</h3>
+                    <p class="text-gray-600 mb-4">Gourmet sandwiches and fresh salads for a perfect mid-day refuel.</p>
+                    <span class="text-xl font-bold text-accent">$7.00 - $10.00</span>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="menu.html" target="_blank" class="bg-coffee-dark text-cream font-semibold py-3 px-10 rounded-full shadow-lg hover:opacity-90 transition duration-300">
+                    See Full Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-16 md:py-24 bg-coffee-light">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-coffee-dark mb-12">Hear It From Our Customers</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <blockquote class="p-8 bg-cream rounded-lg shadow-lg border-l-4 border-accent">
+                    <p class="text-xl italic text-gray-800 mb-4">
+                        "The best coffee shop environment I've ever found! The Lavender Latte is a must-try, and the staff is incredibly welcoming."
+                    </p>
+                    <footer class="text-coffee-dark font-semibold">— Sarah K.</footer>
+                </blockquote>
+
+                <blockquote class="p-8 bg-cream rounded-lg shadow-lg border-l-4 border-accent">
+                    <p class="text-xl italic text-gray-800 mb-4">
+                        "Perfect place for remote work. Fast Wi-Fi, great light, and those chocolate croissants disappear way too fast!"
+                    </p>
+                    <footer class="text-coffee-dark font-semibold">— John M. (Verified Customer)</footer>
+                </blockquote>
+            </div>
+             <div class="text-center mt-12">
+                <a href="#" class="bg-accent text-cream font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-opacity-90 transition duration-300">
+                    Read More 5-Star Reviews
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <section id="location" class="py-16 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            
+            <div>
+                <h2 class="text-4xl font-bold text-coffee-dark mb-6">Visit Us Today</h2>
+                
+                <h3 class="text-2xl font-semibold text-accent mb-3">Our Hours</h3>
+                <ul class="text-lg text-gray-700 space-y-2 mb-8">
+                    <li>**Monday - Friday:** 7:00 AM - 5:00 PM</li>
+                    <li>**Saturday:** 8:00 AM - 4:00 PM</li>
+                    <li>**Sunday:** Closed</li>
+                </ul>
+
+                <h3 class="text-2xl font-semibold text-accent mb-3">Find Us</h3>
+                <address class="text-lg text-gray-700 not-italic">
+                    123 Main Street<br>
+                    Downtown, Cityville, CA 90210
+                </address>
+                <p class="text-lg text-gray-700 mt-2">
+                    <a href="tel:+15551234567" class="text-accent hover:underline">(555) 123-4567</a>
+                </p>
+            </div>
+
+            <div class="w-full h-80 rounded-lg shadow-xl overflow-hidden">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!  1d31638.114956772308!2d79.85207894999999!3d7.6006028500000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2slk!4v1764866466791!5m2!1sen!2slk" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-coffee-dark text-coffee-light py-8">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p>© 2025 Cozy Corner Cafe. All rights reserved.</p>
+            <div class="mt-4 space-x-4">
+                <a href="#" class="hover:text-accent transition duration-300">Facebook</a>
+                <a href="#" class="hover:text-accent transition duration-300">Instagram</a>
+                <a href="mailto:info@cozycornercafe.com" class="hover:text-accent transition duration-300">Email Us</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

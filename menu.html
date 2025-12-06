@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Menu | Cozy Corner Cafe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom color palette for warmth (Matches index.html) */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'coffee-dark': '#4F3323',
+                        'coffee-light': '#D4C4B1',
+                        'cream': '#FFFDF9',
+                        'accent': '#A75F29',
+                    }
+                }
+            }
+        }
+        /* Custom Table Styling */
+        .menu-table th {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 2px solid #D4C4B1; /* coffee-light */
+        }
+        .menu-table td {
+            padding: 1rem;
+            border-bottom: 1px dashed #e5e7eb; /* light gray dash */
+        }
+    </style>
+</head>
+<body class="bg-cream font-sans">
+
+    <header class="bg-coffee-dark text-cream shadow-lg">
+        <div class="max-w-4xl mx-auto flex justify-between items-center p-4">
+            <h1 class="text-2xl font-bold tracking-widest">COZY CORNER MENU</h1>
+            <a href="index.html" class="bg-accent text-cream font-semibold py-2 px-4 rounded-full hover:opacity-90 transition duration-300">
+                &larr; Back to Home
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-16">
+
+        <h2 class="text-5xl font-extrabold text-coffee-dark text-center mb-16">
+            Our Complete Offerings
+        </h2>
+        
+        <section class="mb-12">
+            <h3 class="text-3xl font-bold text-accent border-b-2 border-coffee-light pb-2 mb-6">
+                1. Espresso Bar ☕
+            </h3>
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <table class="menu-table w-full">
+                    <thead>
+                        <tr>
+                            <th class="text-coffee-dark font-semibold w-1/4">Item</th>
+                            <th class="text-coffee-dark font-semibold w-2/4">Description</th>
+                            <th class="text-coffee-dark font-semibold w-1/4 text-right">Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Drip Coffee</td>
+                            <td class="text-gray-600">Medium roast, bottomless cup.</td>
+                            <td class="font-bold text-accent text-right">$2.50</td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Americano</td>
+                            <td class="text-gray-600">Espresso diluted with hot water.</td>
+                            <td class="font-bold text-accent text-right">$3.00</td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Latte</td>
+                            <td class="text-gray-600">Espresso with steamed milk and a thin layer of foam.</td>
+                            <td class="font-bold text-accent text-right">$4.50</td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Cappuccino</td>
+                            <td class="text-gray-600">Equal parts espresso, steamed milk, and foam.</td>
+                            <td class="font-bold text-accent text-right">$4.50</td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Signature Lavender Latte</td>
+                            <td class="text-gray-600">Our special blend with homemade lavender syrup.</td>
+                            <td class="font-bold text-accent text-right">$5.50</td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Mocha</td>
+                            <td class="text-gray-600">Chocolate, espresso, and steamed milk.</td>
+                            <td class="font-bold text-accent text-right">$5.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="mb-12">
+            <h3 class="text-3xl font-bold text-accent border-b-2 border-coffee-light pb-2 mb-6">
+                2. Pastries & Sweets 🥐
+            </h3>
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <table class="menu-table w-full">
+                    <thead>
+                        <tr>
+                            <th class="text-coffee-dark font-semibold w-1/4">Item</th>
+                            <th class="text-coffee-dark font-semibold w-2/4">Description</th>
+                            <th class="text-coffee-dark font-semibold w-1/4 text-right">Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Butter Croissant</td>
+                            <td class="text-gray-600">Flaky, baked fresh daily.</td>
+                            <td class="font-bold text-accent text-right">$2.75</td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Chocolate Croissant</td>
+                            <td class="text-gray-600">Filled with rich dark chocolate.</td>
+                            <td class="font-bold text-accent text-right">$3.50</td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Blueberry Muffin</td>
+                            <td class="text-gray-600">Moist and packed with fresh blueberries.</td>
+                            <td class="font-bold text-accent text-right">$3.00</td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Scone (Daily Flavor)</td>
+                            <td class="text-gray-600">Served with clotted cream and jam.</td>
+                            <td class="font-bold text-accent text-right">$4.00</td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Lemon Bar</td>
+                            <td class="text-gray-600">Tangy citrus dessert with a buttery crust.</td>
+                            <td class="font-bold text-accent text-right">$3.75</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="mb-12">
+            <h3 class="text-3xl font-bold text-accent border-b-2 border-coffee-light pb-2 mb-6">
+                3. Light Bites 🥪
+            </h3>
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <table class="menu-table w-full">
+                    <thead>
+                        <tr>
+                            <th class="text-coffee-dark font-semibold w-1/4">Item</th>
+                            <th class="text-coffee-dark font-semibold w-2/4">Description</th>
+                            <th class="text-coffee-dark font-semibold w-1/4 text-right">Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Turkey & Provolone Sandwich</td>
+                            <td class="text-gray-600">On sourdough with lettuce, tomato, and mayo.</td>
+                            <td class="font-bold text-accent text-right">$8.50</td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Caprese Salad</td>
+                            <td class="text-gray-600">Fresh mozzarella, tomatoes, basil, and balsamic glaze.</td>
+                            <td class="font-bold text-accent text-right">$9.00</td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-coffee-dark">Vegetarian Quiche</td>
+                            <td class="text-gray-600">Spinach and feta baked in a flaky crust.</td>
+                            <td class="font-bold text-accent text-right">$7.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        
+        <p class="text-center text-lg text-gray-600 mt-10">
+            *Please ask your server about today's seasonal specials!
+        </p>
+    </main>
+    
+    <footer class="bg-coffee-dark text-coffee-light py-4 text-center">
+        <p>&copy; 2025 Cozy Corner Cafe.</p>
+    </footer>
+
+</body>
+</html>
